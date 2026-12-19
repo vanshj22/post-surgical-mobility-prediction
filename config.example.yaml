@@ -1,0 +1,32 @@
+# Copy this file to `config.yaml` (gitignored) and map keys to your own authorized tabular dataset.
+# No restricted dataset schemas, column names, or paths are stored in this repository.
+
+data:
+  path: "path/to/your_authorized_dataset.csv"
+  target_col: "outcome_tier"          # 3-class target encoded as 0, 1, 2
+  random_state: 42
+  test_size: 0.20
+
+features:
+  numeric:
+    - "continuous_feature_1"
+  categorical:
+    - "categorical_feature_1"
+    - "categorical_feature_2"
+    - "high_cardinality_site_id"
+
+# Optional mapping from feature name -> high-level domain label for aggregate importance plots
+domain_map:
+  continuous_feature_1: "Demographics"
+  categorical_feature_1: "Pre-Admission Baseline"
+  categorical_feature_2: "Acute Care Process"
+  high_cardinality_site_id: "Site / Facility Effect"
+
+modeling:
+  cv_folds: 5
+  imbalance_strategy: "none"          # Options: "none", "class_weight", "smote"
+  minority_class_index: 2
+  minority_thresholds: [0.50, 0.35, 0.28, 0.22, 0.18]
+  compute_permutation_importance: true
+  export_figures: true
+  figures_dir: "figures"

@@ -1,0 +1,37 @@
+# Restricted datasets & local configurations — NEVER commit
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.xlsx
+*.xls
+*.sav
+*.rds
+*.dta
+data/
+config.yaml
+
+# Serialized models & binary artifacts
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# Block all documents/PDFs except the original portfolio write-up
+*.pdf
+!writeup.pdf
+*.docx
+
+# Scratch scripts, logs, caches & OS files
+*.log
+*.bat
+*.ps1
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
