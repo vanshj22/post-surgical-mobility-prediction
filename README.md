@@ -2,10 +2,11 @@
 
 [![2nd Place — UNSW Health Datathon 2025](https://img.shields.io/badge/2nd%20Place-UNSW%20Health%20Datathon%202025-F59E0B?style=for-the-badge)](writeup.pdf)
 [![Origin](https://img.shields.io/badge/Origin-Hackathon%20%2F%20Competition-0F2744?style=for-the-badge)](#)
+[![LinkedIn Post](https://img.shields.io/badge/LinkedIn-Competition%20Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/feed/update/urn:li:activity:7405845163169918976/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5%2B-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](pipeline.ipynb)
 
-### 📄 [Read the 2-Page Case Study (`writeup.pdf`)](writeup.pdf) &nbsp;|&nbsp; 🧪 [Open the Reproducible Pipeline (`pipeline.ipynb`)](pipeline.ipynb)
+### 📄 [Read the 2-Page Case Study (`writeup.pdf`)](writeup.pdf) &nbsp;|&nbsp; 🧪 [Open the Reproducible Pipeline (`pipeline.ipynb`)](pipeline.ipynb) &nbsp;|&nbsp; 🔗 [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7405845163169918976/)
 
 [![2-Page Case Study Preview](figures/writeup_preview.png)](writeup.pdf)
 
@@ -125,6 +126,7 @@ jupyter notebook pipeline.ipynb
 
 ## Public References
 
+- [UNSW Health Datathon 2025 — LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7405845163169918976/)
 - [Australian Commission on Safety and Quality in Health Care — Hip Fracture Clinical Care Standard (2023)](https://www.safetyandquality.gov.au/standards/clinical-care-standards/hip-fracture-clinical-care-standard)
 - [UNSW Health Datathon 2025](https://www.unsw.edu.au/)
 
