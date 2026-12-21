@@ -17,10 +17,11 @@ config.yaml
 *.h5
 *.pt
 *.onnx
+*.keras
 
-# Block all documents/PDFs except the original portfolio write-up
+# Block all documents/PDFs except the original Executive Summary PDF
 *.pdf
-!writeup.pdf
+!docs/report.pdf
 *.docx
 
 # Scratch scripts, logs, caches & OS files
